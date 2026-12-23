@@ -23,6 +23,12 @@ Nothing: the app only reads. The alerts are disabled.
 - Each BTP service decides what it writes in the audit log
 - SAP is a trademark of SAP SE, which has no link with this app
 
+## Indexes
+
+The searches look in these indexes. Change the macro in Settings, Advanced search, Search macros, if your data is elsewhere.
+
+- sap_index: index IN (main, sap)
+
 ## License
 
 Apache-2.0. Bundled libraries keep their own license.
